@@ -1,52 +1,66 @@
-# Sales-Analytic-Dashboard-1
-This project focuses on analyzing sales data to understand business performance and generate meaningful insights using Power BI and SQL.
-Objectives
+# Sales Analytics Dashboard 📊
+### Interactive Dashboard Creation using Power BI
 
-Analyze total sales and revenue.
+## Project Objective
 
-Track profit and sales performance.
+The objective of this project is to analyze sales data and build an interactive dashboard to understand business performance, identify sales trends, track profitability, and generate meaningful insights that can help businesses make data-driven decisions.
 
-Identify top-performing products and categories.
 
-Understand customer purchasing trends.
 
-Analyze monthly and yearly sales trends.
+## Dataset Used
 
-Tools & Technologies
+- [Download Sales Dataset (CSV)](sales_data.csv)
 
-Power BI
+## Questions (KPIs)
 
-SQL (MySQL)
+- What are the total sales and total profit?
+- What is the overall sales performance?
+- Which month recorded the highest sales?
+- Which products generate the highest revenue?
+- Which product categories contribute the most to sales?
+- Which regions have the highest and lowest sales?
+- What are the monthly and yearly sales trends?
+- Who are the top-performing customers?
+- What is the relationship between sales and profit?
 
-Microsoft Excel
+## Process
 
-Key Features
+- Collected and reviewed the sales dataset.
+- Checked for missing values, duplicates, and data inconsistencies.
+- Cleaned and transformed the data using Power Query.
+- Used SQL to analyze sales data and extract meaningful information.
+- Created relevant measures and KPIs.
+- Designed an interactive dashboard using Power BI.
+- Added charts, slicers, and filters for dynamic analysis.
 
-Sales Performance Analysis
+## Dashboard
 
-Revenue & Profit Analysis
+![Sales Analytics Dashboard](256790772-23e117f3-fd1d-4c0b-a0a7-391795d3ca79.png)
 
-Product Category Analysis
+## Project Insights
 
-Customer Insights
+- Analyzed overall sales and profit performance to understand business growth.
+- Identified top-performing products and categories based on revenue.
+- Evaluated monthly sales trends to identify high-performing periods.
+- Compared regional sales performance to identify key markets.
+- Analyzed customer purchasing patterns and their contribution to total sales.
+- Identified areas where sales performance can be improved.
 
-Interactive Dashboard with Filters
+## Final Conclusion
 
-Key Insights
+The Sales Analytics Dashboard provides a clear overview of business sales performance, revenue trends, product performance, and customer behavior. The insights generated can help businesses identify growth opportunities, improve sales strategies, focus on high-performing products, and make better data-driven decisions.
 
-Identified overall sales and profit performance across different periods.
+## Tools & Technologies
 
-Analyzed monthly and yearly sales trends to understand business growth.
+- Microsoft Power BI
+- SQL (MySQL)
+- Microsoft Excel
+- Power Query
+- 
+## View Dashboard
 
-Identified top-performing products and product categories based on sales.
+[Click here to view Dashboard Screenshot](256790772-23e117f3-fd1d-4c0b-a0a7-391795d3ca79.png)
 
-Evaluated regional sales performance to identify high-revenue and low-performing regions.
+## Author
 
-Analyzed customer purchasing patterns and sales contribution.
-
-Compared sales and profit across different product categories.
-
-Used interactive filters to explore sales performance by region, category, and time period.
-
-Author
-Rohit 
+**Rohit More**
